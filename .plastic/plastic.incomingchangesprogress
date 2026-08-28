@@ -1,0 +1,20 @@
+[
+  {
+    "MountId": "56e62dd7-241f-41e9-8c6b-dd4ca4513e62",
+    "AncestorCsetIds": [
+      6
+    ],
+    "SourceCsetId": 7,
+    "DestinationCsetId": 6,
+    "FileConflicts": [
+      {
+        "Path": "/Assets/Character/Run (32x32).png",
+        "ItemId": 308,
+        "ParentItemId": 225,
+        "BaseRevId": 138,
+        "SourceRevId": 456,
+        "DestinationRevId": 138
+      }
+    ]
+  }
+]
